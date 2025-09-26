@@ -1,0 +1,8 @@
+{
+  "name": "VISION X",
+  "description": "An interactive web application to explore and demonstrate fundamental concepts of Computer Vision, OpenCV, and Convolutional Neural Networks (CNNs) using the Gemini API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
